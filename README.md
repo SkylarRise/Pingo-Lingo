@@ -1,4 +1,3 @@
-"""
 # Pingo Lingo (Telegram bot)
 
 🧠 Telegram-бот для тренировки перевода английских слов.
