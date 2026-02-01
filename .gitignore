@@ -1,0 +1,44 @@
+"""
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.env/
+.env.*
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local config / secrets
+.env
+.env.local
+
+# Database / migrations (если появятся)
+alembic.ini
+migrations/
+
+# Tests cache
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+"""

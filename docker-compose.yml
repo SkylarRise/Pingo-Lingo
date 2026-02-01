@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: workout_ddx_log
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: workout_ddx_log_db
+      POSTGRES_USER: workout_ddx_log_user
+      POSTGRES_PASSWORD: workout_ddx_log_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+volumes:
+  postgres_data:
